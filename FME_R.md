@@ -11,7 +11,12 @@ Exploratory work to see if R could be a viable option.
 
 ### Correspondance table between FME and R
 
-* Tester
+All those elements are within the SF library
+
+`install.packages("sf")
+library(sf)`
+
+* Tester 
 * FeatureMerger
 * AttributeManager
 * Counter
