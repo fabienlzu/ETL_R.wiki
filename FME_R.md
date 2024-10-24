@@ -16,13 +16,13 @@ All those elements are within the SF library
 `install.packages("sf")
 library(sf)`
 
-* Tester                                                            `filter(field == 'value')`
-* FeatureMerger
-* AttributeManager
-* Counter
-* SpatialRelator
-* AttributeKeeper
-* Reprojector
-* VertexCreator
-* AttributeRounder
+* Tester_____________`filter(field == 'value')`
+* FeatureMerger______
+* AttributeManager___
+* Counter____________
+* SpatialRelator_____
+* AttributeKeeper____
+* Reprojector________
+* VertexCreator______
+* AttributeRounder___
 
