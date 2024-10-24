@@ -16,7 +16,7 @@ All those elements are within the SF library
 `install.packages("sf")
 library(sf)`
 
-* Tester 
+* Tester                                                            `filter(field == 'value')`
 * FeatureMerger
 * AttributeManager
 * Counter
