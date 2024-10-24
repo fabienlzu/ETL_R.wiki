@@ -9,3 +9,15 @@ Exploratory work to see if R could be a viable option.
 * Create a correspondance table between functionalities in FME and code in R
 * Keep inventory or issues, see if there's way around it
 
+### Correspondance table between FME and R
+
+* Tester
+* FeatureMerger
+* AttributeManager
+* Counter
+* SpatialRelator
+* AttributeKeeper
+* Reprojector
+* VertexCreator
+* AttributeRounder
+
